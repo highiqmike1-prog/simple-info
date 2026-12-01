@@ -1,0 +1,37 @@
+{
+  "_fv": 92,
+  "_type": "overlay",
+  "definition": {
+    "priority": "NORMAL",
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_tooldurlogic",
+          "text": {
+            "fixedValue": "",
+            "name": "Tooldurlogic"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "hasShadow": true,
+          "anchorPoint": "TOP_LEFT",
+          "x": 0,
+          "y": 17,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "gridSettings": {
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
+      "snapOnGrid": false
+    }
+  }
+}
