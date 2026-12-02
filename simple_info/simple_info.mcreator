@@ -30,18 +30,84 @@
           "src/main/java/net/mcreator/simpleinfo/client/screens/ToolduroverlayOverlay.java"
         ]
       }
+    },
+    {
+      "name": "Booltooldurtunnel",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tool_dur_display_bool",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/simpleinfo/procedures/BooltooldurtunnelProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Timelogic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "timelogic",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/simpleinfo/procedures/TimelogicProcedure.java"
+        ]
+      }
     }
   ],
-  "variable_elements": [],
+  "variable_elements": [
+    {
+      "name": "sec",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "mininates",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "hours",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "days",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "gui.simple_info.toolduroverlay.label_empty": "time"
+    }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/simpleinfo/SimpleInfoMod.java",
+      "src/main/java/net/mcreator/simpleinfo/network/SimpleInfoModVariables.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/resources/pack.mcmeta"
     ]
@@ -63,6 +129,7 @@
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "net.mcreator.simpleinfo"
   },
   "mcreatorVersion": 202600348716

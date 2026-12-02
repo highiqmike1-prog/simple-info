@@ -11,6 +11,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.client.Minecraft;
 
 import net.mcreator.simpleinfo.procedures.TooldurlogicProcedure;
+import net.mcreator.simpleinfo.procedures.TimelogicProcedure;
+import net.mcreator.simpleinfo.procedures.BooltooldurtunnelProcedure;
 
 @EventBusSubscriber(Dist.CLIENT)
 public class ToolduroverlayOverlay {
@@ -30,9 +32,13 @@ public class ToolduroverlayOverlay {
 			z = entity.getZ();
 		}
 		if (true) {
+			if (BooltooldurtunnelProcedure.execute(entity))
+				event.getGuiGraphics().drawString(Minecraft.getInstance().font,
+
+						TooldurlogicProcedure.execute(entity), 1, 227, -3342388, false);
 			event.getGuiGraphics().drawString(Minecraft.getInstance().font,
 
-					TooldurlogicProcedure.execute(entity), 0, 17, -3342388, true);
+					TimelogicProcedure.execute(world), w / 2 + -211, h / 2 + 53, -6710785, false);
 		}
 	}
 }

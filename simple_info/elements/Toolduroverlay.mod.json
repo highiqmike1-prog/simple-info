@@ -16,10 +16,30 @@
             "value": -3342388,
             "falpha": 0.0
           },
-          "hasShadow": true,
+          "hasShadow": false,
+          "displayCondition": "Booltooldurtunnel",
           "anchorPoint": "TOP_LEFT",
-          "x": 0,
-          "y": 17,
+          "x": 1,
+          "y": 227,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty",
+          "text": {
+            "fixedValue": "time",
+            "name": "Timelogic"
+          },
+          "color": {
+            "value": -6710785,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "anchorPoint": "CENTER",
+          "x": 2,
+          "y": 173,
           "locked": false
         }
       }

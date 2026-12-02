@@ -1,0 +1,88 @@
+{
+  "mod_elements": [
+    {
+      "name": "Tooldurlogic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tooldurlogic",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/simpleinfo/procedures/TooldurlogicProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Toolduroverlay",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "toolduroverlay",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/simpleinfo/client/screens/ToolduroverlayOverlay.java"
+        ]
+      }
+    },
+    {
+      "name": "Booltooldurtunnel",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "booltooldurtunnel",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/simpleinfo/procedures/BooltooldurtunnelProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/simpleinfo/SimpleInfoMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "simple_info",
+    "modName": "simple info",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.simpleinfo"
+  },
+  "mcreatorVersion": 202600348716
+}
