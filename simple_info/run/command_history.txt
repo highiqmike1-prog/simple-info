@@ -1,3 +1,0 @@
-/gamemode survival
-/give Dev minecraft:stone_axe
-/tick rate 1000
